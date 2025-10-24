@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+     
+     background-color: rgba(0, 0, 0, 0.399);
+    
+
+   
+    
+}
+.netflix{
+     background-color: rgba(0, 0, 0, 0.633);
+      background-image: url(https://wallpapers.com/images/hd/netflix-background-gs7hjuwvv2g0e9fj.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:0 170px;
+ 
+   
+
+}
+.input {
+    display: flex;
+    align-items: center;
+    gap: 20px;  
+}
+
+.btn{
+    height: 30px;
+    width: 80px;
+    background-color: rgba(255, 0, 0, 0.801);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+}
+.select{
+    height: 28px;
+    width: 120px;
+   
+    color: white;
+    padding:0 20px;
+    gap: 20px;
+}
+.main{
+  
+    height: 90vh;
+    width: auto;
+    display: flex;     
+    flex-direction: column;  
+    justify-content: center; 
+    align-items: center;     
+    gap: 20px;
+ 
+}
+
+#bold{
+    font-size: 23px;
+    padding: 0 50px;
+}
+#head11{
+    font-size: 50px;
+    color: white;
+}
+#bold{
+    color: white;
+}
+#para{
+    font-size: 14px;
+    color: white;
+
+}
+.input2{
+    height: 30px;
+    width:250px;
+    color: white;
+    padding: 0 0 0 10px;
+    border: none;
+    margin :0 5px 0 0;
+   
+}
+.btn2{
+    height: 34px;
+    width:140px;
+    background-color:rgba(255, 0, 0, 0.801);
+    border: none;
+  
+
+}

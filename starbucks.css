@@ -1,0 +1,183 @@
+
+
+* {
+    margin: 0;
+    
+ 
+    
+}
+.navbar{
+    position: sticky;
+    top: 0;
+ 
+}
+
+.nav {
+    list-style: none;  
+    padding: 0;
+    margin: 0;
+    display: flex;   /* flex is better than inline */
+    gap: 30px;       /* spacing between nav items */
+}
+
+.nav-items a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;  /* left vs right */
+    align-items: center;
+    padding: 10px 70px;
+    background:#FFFFFF;
+}
+
+.navbar1 {
+    display: flex;
+    align-items: center;
+    gap: 50px; /* space between logo and nav links */
+}
+
+.navbar2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;} /* space between input and icon */
+
+ .navbar2 i {
+    background: #00754a;  /* Starbucks green */
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+.navbar2 input {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+/* layer */
+
+.layer{
+    border: 0px solid black;
+    height: 100px;
+    background-color:#00754A;
+    display: flex;
+    justify-content: space-between;
+    padding:0 100px;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.877);
+}
+#text{
+    border: 1px solid wheat;
+    border-radius: 10px;
+    padding: 5px;
+   
+}
+.products {
+    display: flex;
+    justify-content: space-evenly; /* spread items evenly */
+    padding-top: 30px;
+    text-align: center;            /* centers names under images */
+}
+
+.product {
+    display: flex;
+    flex-direction: column;  /* stack image above name */
+    align-items: center;     /* center them horizontally */
+}
+
+.imgs {
+    border-radius: 100px;
+    height: 130px;
+    width: 130px;
+    object-fit: cover; /* keep image fit */
+}
+.items h3{
+    margin: 20px 0 0 80px;
+}
+.products h4{
+    margin-top: 10px;
+}
+.items{
+    
+    height: 300px; 
+}
+.container{
+    height: 250px;
+    
+     background-color: rgba(168, 153, 132, 0.129);
+}
+
+.inside-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    
+  
+}
+.inside-container h5{
+    color: #00754A;
+}
+.box{
+    height: 180px;
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 0 50px;
+    
+}
+.container2{
+    height: 400px;
+   
+    margin-top: 80px;
+    background-color: rgba(168, 153, 132, 0.129);
+    
+}
+.container2 h5{
+    color: #00754a;
+
+}
+.inside-container2{
+
+    display: flex;
+    justify-content: space-between;
+     padding: 20px 50px;
+}
+.box2{
+    height: 300px;
+    margin: 0 50px;
+   
+    border-radius: 10px;
+    background-image: url(https://esquirescoffee.co.uk/wp-content/uploads/2022/08/Barista-operating-coffee-machine-featured-image-1.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.102);
+    
+ 
+   
+}
+.box2:hover{
+  background-color: rgba(0, 0, 0, 0.393);
+    transition: 5s;
+}
+.box2 button{
+    height: 20px;
+    width: 150px;
+    border-radius: 50px;
+   
+    margin: 0 150px;
+
+}
+.box2 p,h3{
+    margin: 0 80px;
+}

@@ -1,0 +1,12 @@
+li{
+    color: rgb(156, 123, 83);
+}
+.main {
+  display: flex;
+  flex-direction: row;       /* Items in a row */
+  justify-content: space-around; /* Even spacing across full width */
+  align-items: center;       /* Align vertically in center */
+  background: #333;
+  padding: 10px 20px;
+}
+
